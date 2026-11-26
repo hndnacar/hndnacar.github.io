@@ -1,0 +1,163 @@
+const projectData = {
+    tubitak: {
+        title: "TÜBİTAK Destekli Burs Başvuru Uygulaması",
+        desc: "<br><strong>Durum (Situation):</strong> Öğrenciler farklı platformlara dağılmış burs ilanlarına ulaşmakta ve kurumların güvenilirliğini teyit etmekte zorlanıyor; burs veren kurumlar ise uygun adaylara erişimde verimlilik sorunu yaşıyordu.<br><br><strong>Görev (Task):</strong> Kurum ve öğrenci verilerinin güvenliğini ön planda tutan, kurumların meşruiyetini web siteleri üzerinden doğrulayan ve tüm burs fırsatlarını tek bir mobil platformda toplayan bir uygulama geliştirmeyi hedefledim.<br><br><strong>Eylem (Action):</strong> TÜBİTAK desteği kapsamında Flutter, Dart ve Firebase kullanarak kurum doğrulama, güvenli veri yönetimi ve öğrenci-burs eşleştirme özelliklerine sahip uçtan uca bir mobil uygulama geliştirdim.<br><br><strong>Sonuç (Result):</strong> Öğrencilerin doğrulanmış burslara tek noktadan güvenle başvurabildiği ve kurumların doğru adaylarla eşleşebildiği fonksiyonel bir mobil çözüm tamamlandı.",
+        tech: "Flutter, Dart, Firebase",
+        link: ""
+    },
+    pedagog: {
+        title: "Çocuk Resimlerinden Psikolojik Analiz",
+        desc: "<br><strong>Durum (Situation):</strong> Çocukların çizdiği resimlerin manuel olarak değerlendirilmesi zaman alıcı olabiliyor; nesne konumu, ölçek ve çizim yoğunluğu gibi görsel ipuçlarını destekleyecek objektif bir analiz aracına ihtiyaç duyuluyordu.<br><br><strong>Görev (Task):</strong> Çocuk çizimlerindeki figürleri otomatik olarak algılayıp konumsal ve oransal ölçütler üzerinden ön psikolojik analiz sunabilen yerel bir web uygulaması geliştirmeyi amaçladım.<br><br><strong>Eylem (Action):</strong> YOLO tabanlı nesne tespiti ve görüntü işleme teknikleriyle çizimlerdeki nesne konumu, yoğunluk ve ölçek metriklerini çıkaran bir yapay zeka modeli geliştirip yerel web arayüzüne entegre ettim.<br><br><strong>Sonuç (Result):</strong> Değerlendirme süreçlerine hızlı ve veri odaklı ön analiz desteği sağlayan bir yapay zeka prototipi ortaya çıktı.",
+        tech: "Python, YOLO, Görüntü İşleme, HTML, CSS, JavaScript",
+        link: ""
+    },
+    ajan: {
+        title: "Lokal Yapay Zeka Ajanı ve İş Zekası Otomasyonu",
+        desc: "<br><strong>Durum (Situation):</strong> İş zekası süreçlerindeki tekrarlayan veri akışlarının manuel yürütülmesi zaman kaybına neden oluyor, bulut bağımlı yapay zeka servisleri ise maliyet ve gizlilik kısıtları doğuruyordu.<br><br><strong>Görev (Task):</strong> Tamamen yerel ortamda çalışan bir yapay zeka ajanı oluşturmak ve iş zekası modelinin tüm iş akışlarını otomatikleştirmek hedeflendi.<br><br><strong>Eylem (Action):</strong> ONNX ile lokalde çalışan yapay zeka ajanını geliştirdim ve n8n platformu üzerinden iş zekası modelinin veri işleme ve bildirim süreçlerini uçtan uca otomatikleştiren yerel bir web uygulaması tasarladım.<br><br><strong>Sonuç (Result):</strong> Dış servis bağımlılığı olmadan çalışan, iş zekası operasyonlarında manuel iş yükünü azaltan verimli bir yerel otomasyon sistemi elde edildi.",
+        tech: "ONNX, n8n, HTML, CSS, JavaScript",
+        link: ""
+    },
+    saga: {
+        title: "Saga Orkestrasyonu Otel Sistemi",
+        desc: "<br><strong>Durum (Situation):</strong> Dağıtık mikroservis mimarilerinde oda ayırma, ödeme ve onay gibi çok adımlı rezervasyon süreçlerinde herhangi bir servisin hata vermesi durumunda veri tutarsızlığı riski oluşuyordu.<br><br><strong>Görev (Task):</strong> Mikroservisler arasında veri tutarlılığını koruyan ve hata durumlarında geri alma (telafi) adımlarını yöneten bir otel rezervasyon sistemi simüle etmeyi amaçladım.<br><br><strong>Eylem (Action):</strong> Backend tarafında Node.js ve NestJS ile Saga orkestrasyon desenini kurguladım; frontend tarafında ise rezervasyon akışını yöneten Flutter tabanlı mobil uygulamayı geliştirdim.<br><br><strong>Sonuç (Result):</strong> Hata anlarında işlemleri tutarlı biçimde geri alabilen, sürdürülebilir ve mimari bütünlüğe sahip bir dağıtık sistem simülasyonu başarıyla tamamlandı.",
+        tech: "Flutter, Node.js, NestJS, Mikroservis Mimarisi, Saga Pattern",
+        link: ""
+    },
+    veritabani: {
+        title: "Veritabanı Tasarımı ve Yönetim Projesi",
+        desc: "<br><strong>Durum (Situation):</strong> İlişkisel verilerin tutarsızlık ve veri tekrarı olmadan saklanması, hızlı sorgulanması ve düzenli biçimde yönetilmesi için sağlam bir veritabanı yapısına ihtiyaç vardı.<br><br><strong>Görev (Task):</strong> Veritabanı tasarımı, yönetimi ve karmaşık sorgu işlemlerini kapsayan güvenilir bir masaüstü uygulaması geliştirmeyi hedefledim.<br><br><strong>Eylem (Action):</strong> İlişkisel şema ve tablo yapılarını tasarladım; karmaşık SQL sorguları, veri bütünlüğü kuralları ve kayıt yönetimi işlevlerini içeren masaüstü arayüzünü hayata geçirdim.<br><br><strong>Sonuç (Result):</strong> Yüksek veri tutarlılığı sunan, karmaşık sorguları verimli şekilde çalıştıran kapsamlı bir veritabanı yönetim projesi geliştirildi.",
+        tech: "SQL, Veritabanı Tasarımı, Masaüstü Uygulama Geliştirme",
+        link: ""
+    },
+    ml: {
+        title: "ML Model Performans Analizi",
+        desc: "<br><strong>Durum (Situation):</strong> Makine öğrenmesi problemlerinde farklı algoritmaların performansını tek bir doğruluk metriğiyle değerlendirmek, özellikle dengesiz veri setlerinde yanıltıcı olabiliyordu.<br><br><strong>Görev (Task):</strong> Birden fazla makine öğrenmesi modelini istatistiksel olarak güvenilir metriklerle kıyaslayarak en başarılı modeli bilimsel ölçütlerle belirlemeyi amaçladım.<br><br><strong>Eylem (Action):</strong> En az üç farklı makine öğrenmesi modelini çapraz doğrulama (cross-validation) yöntemiyle test ettim; F1 skoru, özgüllük (specificity) ve doğruluk metrikleri üzerinden kapsamlı performans analizleri gerçekleştirdim.<br><br><strong>Sonuç (Result):</strong> Modellerin güçlü ve zayıf yönlerini net biçimde ortaya koyan, en verimli algoritmanın objektif olarak seçilmesini sağlayan karşılaştırmalı bir performans analizi elde edildi.",
+        tech: "Python, Machine Learning, Cross-Validation, F1 Skoru, Performans Analizi",
+        link: ""
+    },
+    gorüntüisleme: {
+        title: "Manuel ve Hazır Kütüphane Tabanlı Görüntü İşleme",
+        desc: "<br><strong>Durum (Situation):</strong> Hazır görüntü işleme kütüphanelerinin arka plandaki algoritmik işleyişini derinlemesine kavramak ve sağladıkları performans optimizasyonunu somut verilerle ölçmek gerekiyordu.<br><br><strong>Görev (Task):</strong> Görüntü işleme algoritmalarını hem hiçbir hazır kütüphane kullanmadan hem de OpenCV ve NumPy ile geliştirerek hız ve optimizasyon farklarını kıyaslamayı hedefledim.<br><br><strong>Eylem (Action):</strong> Google Colab ortamında piksel tabanlı görüntü işleme algoritmalarını sıfırdan manuel olarak kodladım; ardından aynı işlemleri OpenCV ve NumPy kütüphaneleriyle uygulayarak çalışma sürelerini ve kaynak kullanımını karşılaştırdım.<br><br><strong>Sonuç (Result):</strong> Görüntü işleme algoritmalarının temel mantığı pekiştirildi ve vektörel kütüphane kullanımının performans üzerindeki belirgin optimizasyon katkısı ortaya konuldu.",
+        tech: "Python, Google Colab, OpenCV, NumPy",
+        link: ""
+    },
+    bulut: {
+        title: "AWS: Ölçeklenebilir Bulut Mimarisi Tasarımı",
+        desc: "<br><strong>Durum (Situation):</strong> Değişken trafik yoğunluğu altında kesintisiz hizmet verebilen, tek nokta arızasına karşı dayanıklı ve ağ güvenliği katmanlarıyla korunan bir bulut altyapısına ihtiyaç duyuluyordu.<br><br><strong>Görev (Task):</strong> AWS üzerinde yüksek kullanılabilirliğe sahip ve CPU yüküne göre kaynaklarını dinamik olarak ölçekleyebilen bir sistem mimarisi tasarlamayı amaçladım.<br><br><strong>Eylem (Action):</strong> İki farklı erişilebilirlik bölgesinde (AZ) çalışan VPC altyapısı ve ağ güvenliği katmanlarını yapılandırdım; Application Load Balancer (ALB) ve Auto Scaling entegrasyonu ile CPU yüküne bağlı otomatik ölçekleme kuralları oluşturdum.<br><br><strong>Sonuç (Result):</strong> Yüksek erişilebilirlik, arıza toleransı ve dinamik kaynak yönetimi sunan ölçeklenebilir bir AWS bulut mimarisi başarıyla hayata geçirildi.",
+        tech: "AWS, VPC, Application Load Balancer (ALB), Auto Scaling, Bulut Güvenliği",
+        link: ""
+    },
+    oyun: {
+        title: "Unity-C# Tabanlı Oyun Programlama",
+        desc: "<br><strong>Durum (Situation):</strong> Gerçek zamanlı etkileşim, oyun fiziği ve nesne yönelimli yazılım tasarımını uygulamalı olarak bir araya getiren bir oyun projesi geliştirmek hedefleniyordu.<br><br><strong>Görev (Task):</strong> Unity oyun motoru ve C# kullanarak temel oyun döngüsüne, akıcı karakter kontrollerine ve sahne yönetimine sahip oynanabilir bir oyun oluşturmayı amaçladım.<br><br><strong>Eylem (Action):</strong> C# ile modüler oyun scriptleri, karakter hareket ve çarpışma mekanikleri, oyun durumu yönetimi ve kullanıcı arayüzü bileşenlerini Unity ortamında geliştirdim.<br><br><strong>Sonuç (Result):</strong> Akıcı oynanış sunan ve temiz kod yapısıyla geliştirilebilir bir Unity-C# oyunu tamamlandı.",
+        tech: "Unity, C#, Oyun Mekaniği, OOP",
+        link: ""
+    },
+    digitaltwin: {
+        title: "Üretim Hattı Dijital İkizi (Digital Twin) ve Zaman Makinesi",
+        desc: "<br><strong>Durum (Situation):</strong> Üretim hatlarında yaşanabilecek darboğazları ve verimlilik (OEE) kayıplarını arıza gerçekleşmeden önce öngörebilmek için Dijital İkiz (Digital Twin) teknolojisi büyük önem taşıyor. Şirket bünyesinde bu alanda bilgi sahibi olduğum NVIDIA Omniverse ve Isaac Sim teknolojileri kullanılıyor; ancak kişisel bilgisayar donanımım bu yüksek kaynak gerektiren platformları çalıştırmaya elverişli değildi.<br><br><strong>Görev (Task):</strong> NVIDIA Omniverse ve Isaac Sim tabanlı dijital ikiz mimarisindeki canlı 3D fabrika takibi, istasyon telemetrisi, kestirimci darboğaz tespiti ve 'what-if' müdahale analizi prensiplerini standart donanımlarda da sorunsuz çalışabilecek web tabanlı bir Digital Twin çözümüne dönüştürmeyi amaçladım.<br><br><strong>Eylem (Action):</strong> Python Flask, Three.js (WebGL) ve OrbitControls kullanarak 4 istasyonlu (Metal İskelet Kaynak, Sünger Döküm, Kılıf Dikim, Final Montaj) hareketli konveyör, 6 eksenli robot kollar ve Andon ikaz kulelerinden oluşan 360° etkileşimli 3D dijital ikizi tasarladım. T+0 ile T+48 saat aralığında ileri sarılabilen zaman makinesi sürgüsü, canlı OEE/çevrim süresi/kuyruk metrikleri, önleyici bakım ve dinamik hat dengeleme karar kartları ile yerel Ollama (Qwen3) LLM destekli kök neden analiz günlüğünü sisteme entegre ettim.<br><br><strong>Sonuç (Result):</strong> Ağır GPU bağımlılığı olmadan her bilgisayarda çalışabilen bir 3D üretim hattı dijital ikizi prototipi geliştirildi; olası hat darboğazlarının ve farklı operasyonel kararların OEE, üretim kaybı ve finansal etkilerinin önceden simüle edilebilmesi sağlandı.",
+        tech: "Digital Twin, Three.js, WebGL, Python, Flask, Ollama (Qwen3), HTML5, CSS3, JavaScript, NVIDIA Omniverse & Isaac Sim (Bilgi Birikimi)",
+        link: ""
+    },
+    seatevo: {
+        title: "Seat Evo: AI Vision ve Otomotiv Koltuk Simülasyonu",
+        desc: "<br><strong>Durum (Situation):</strong> Martur Fompak International'daki stajım sırasında düzenlenen AI Days etkinliğinde, araç koltuğunun sürüş güvenliği ve konfor üzerindeki kritik rolünü ve üretimdeki yapay zeka uygulamalarını ziyaretçilerin doğrudan deneyimleyebileceği dikkat çekici bir projeye ihtiyaç vardı.<br><br><strong>Görev (Task):</strong> Otomobil koltuğunu odağa alarak ahşap tabureden akıllı VIP kabine kadar 4 aşamalı koltuk evrimini ve entegre yapay zeka modüllerini etkileşimli biçimde gösteren bir simülasyon geliştirmeyi hedefledim.<br><br><strong>Eylem (Action):</strong> Three.js ve JavaScript ile dinamik S-viraj fiziği, koltuk sarsıntı/yatma mekaniği ve 4 aşamalı 3D koltuk modelleri tasarladım. OSB 4-Köşe kaynak kontrolü (OK/NOK tespiti ve kalibrasyon), Akçalar sünger yan destek basınç haritası/başlık damga doğrulaması ve gece fırtınasında 37°C ısıtma ile ambiyansı otomatik yöneten Otonom Kabin AI modüllerini 3D-2D Computer Vision katmanıyla entegre ettim; ayrıca canlı sürüş telemetrisiyle çalışan yerel Ollama (Llama 3.2) destekli AI Başmühendis sohbet ajanını ve Ar-Ge karar quizlerini ekledim.<br><br><strong>Sonuç (Result):</strong> AI Days katılımcılarının sürüş sırasında koltuk mühendisliğinin farkını birebir hissetmesini sağlayan, görüntü işleme ve otonom kabin teknolojilerini tek bir interaktif deneyimde birleştiren dikkat çekici bir demo uygulaması ortaya çıktı.",
+        tech: "Three.js, WebGL, HTML5, CSS3, Tailwind CSS, JavaScript, Ollama (Llama 3.2), 3D-2D Computer Vision",
+        link: ""
+    },
+    smartdoc: {
+        title: "SmartDoc: Dockerize Çoklu Ajan (Multi-Agent) Kurumsal RAG Platformu",
+        desc: "<br><strong>Durum (Situation):</strong> Kurum içinde İnsan Kaynakları, Satış & Pazarlama ve AI Portal gibi farklı departmanlara ait kurallar, fiyat listeleri ve proje dökümanları dağınık halde bulunuyor; çalışanların departman bazlı doğru bilgiye tek bir merkezi sistemden hızlıca ulaşması ve uygulamanın her ortamda sorunsuz taşınabilir olması gerekiyordu.<br><br><strong>Görev (Task):</strong> Gelen soruları otomatik olarak ilgili departmana yönlendirebilen çoklu ajan (Multi-Agent) RAG mimarisi tasarlamak ve tüm backend ile vektör veritabanı altyapısını Docker ile konteynerleştirerek ortam bağımsız biçimde ayağa kaldırmayı hedefledim.<br><br><strong>Eylem (Action):</strong> LangChain, Google Gemini (2.5 Flash), Hugging Face embeddings ve ChromaDB kullanarak her departman için ayrı vektör koleksiyonları (İK, Satış, AI Portal) ile uzmanlaşmış ajanlar ve merkezi bir yönlendirici (Router Agent) geliştirdim. Python Flask REST API (/api/chat) ve departman bazlı yüzen sohbet pencerelerine sahip 'Merkezi Zeka' web arayüzünü entegre ettim. Docker bilgimi uygulayarak python:3.12-slim tabanlı, katman önbellekleme (layer caching) optimizasyonlu bir Dockerfile ve .dockerignore yapılandırması hazırlayıp uygulamayı vektör veritabanıyla birlikte Docker konteyneri içinde ayağa kaldırdım.<br><br><strong>Sonuç (Result):</strong> Departmanlara özel izole bilgi bankalarıyla halüsinasyonsuz ve net yanıtlar üreten, kurulum karmaşası olmadan Docker üzerinden tek komutla her ortamda çalıştırılabilen ölçeklenebilir bir kurumsal Merkezi Zeka platformu hayata geçirildi.",
+        tech: "Docker, Python, Flask, LangChain, ChromaDB, Google Gemini 2.5 Flash, Hugging Face Embeddings, Multi-Agent Router, RAG, HTML, CSS, JavaScript",
+        link: ""
+    },
+};
+
+function openProject(id) {
+    const project = projectData[id];
+    const modal = document.getElementById('project-modal');
+    const body = document.getElementById('modal-body');
+
+    body.innerHTML = `
+        <div class="project-details">
+            <h2>${project.title}</h2>
+            <p><strong>Açıklama:</strong> ${project.desc}</p>
+            <p><strong>Kullanılan Teknolojiler:</strong> ${project.tech}</p>
+            ${project.link !== "#" ? `<a href="${project.link || '#'}" target="_blank" class="btn-main">Projeye Git</a>` : ""}
+        </div>
+    `;
+    modal.style.display = "block";
+    document.body.style.overflow = "hidden";
+    modal.scrollTop = 0;
+    const modalContent = modal.querySelector('.modal-content');
+    if (modalContent) modalContent.scrollTop = 0;
+}
+
+function closeProject() {
+    document.getElementById('project-modal').style.display = "none";
+    document.body.style.overflow = "";
+}
+
+// Modal dışına tıklayınca kapatma
+window.onclick = function(event) {
+    const modal = document.getElementById('project-modal');
+    if (event.target == modal) {
+        modal.style.display = "none";
+        document.body.style.overflow = "";
+    }
+}// 1. Sayfa kaydırdıkça bölümlerin yumuşakça gelmesi
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('active');
+    });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// 2. Modern Halka İmleç
+const cursor = document.querySelector("#cursor-outline");
+window.addEventListener("mousemove", (e) => {
+    cursor.style.left = e.clientX - 15 + "px";
+    cursor.style.top = e.clientY - 15 + "px";
+});
+
+// Linklere gelince imleç büyüsün
+document.querySelectorAll('a, .card, .photo-frame').forEach(item => {
+    item.addEventListener('mouseenter', () => { cursor.style.transform = "scale(1.8)"; cursor.style.background = "rgba(0, 209, 178, 0.1)"; });
+    item.addEventListener('mouseleave', () => { cursor.style.transform = "scale(1)"; cursor.style.background = "transparent"; });
+});
+
+// 3. Giriş Sayfası Dinamik Yazı Efekti (Typer)
+const typer = document.querySelector('.typer');
+const words = typer.getAttribute('data-words').split(',');
+let wordIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+
+function typeEffect() {
+    const currentWord = words[wordIndex];
+    
+    if (isDeleting) {
+        typer.textContent = currentWord.substring(0, charIndex - 1);
+        charIndex--;
+    } else {
+        typer.textContent = currentWord.substring(0, charIndex + 1);
+        charIndex++;
+    }
+
+    let typeSpeed = isDeleting ? 50 : 100;
+
+    if (!isDeleting && charIndex === currentWord.length) {
+        isDeleting = true;
+        typeSpeed = 1500; // Kelime bittiğinde bekleme süresi
+    } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        typeSpeed = 500;
+    }
+
+    setTimeout(typeEffect, typeSpeed);
+}
+
+// Efekti başlat
+typeEffect();
