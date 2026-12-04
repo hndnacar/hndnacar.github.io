@@ -548,6 +548,63 @@ footer {
     transform: scale(1.02);
 }
 
+/* MASAÜSTÜ / WEB VİTRİN ÇERÇEVESİ (martur-zaman-makinesi.html) */
+.gallery-grid.desktop-grid {
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 28px;
+}
+
+.desktop-frame {
+    background: #14181f;
+    border-radius: 18px;
+    padding: 10px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+    margin-bottom: 18px;
+    position: relative;
+    overflow: hidden;
+}
+
+.desktop-frame img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 11px;
+    display: block;
+    background: #ffffff;
+    transition: transform 0.35s ease;
+}
+
+.screen-card:hover .desktop-frame img {
+    transform: scale(1.02);
+}
+
+.showcase-icon-badge {
+    width: 108px;
+    height: 108px;
+    border-radius: 28px;
+    background: linear-gradient(135deg, #0f172a 0%, #0284c7 100%);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 16px 35px rgba(0, 209, 178, 0.18);
+    border: 2px solid #e6f9f6;
+    margin-bottom: 24px;
+    font-size: 2.4rem;
+    line-height: 1;
+}
+
+.showcase-icon-badge span {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 6px;
+    color: #bae6fd;
+}
+
 .zoom-hint {
     position: absolute;
     right: 18px;

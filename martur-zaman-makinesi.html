@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martur Zaman Makinesi | 3D Sanal İkiz Vitrini | Handan Acar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="cursor-outline"></div>
+
+    <nav>
+        <a href="index.html" class="logo" style="text-decoration:none; color:inherit;">HANDAN<span>ACAR</span></a>
+        <ul>
+            <li><a href="index.html#projects">← Projelere Dön</a></li>
+            <li><a href="#screenshots">Ekran Görüntüleri</a></li>
+            <li><a href="#tech-summary">Mimari &amp; Güvenlik</a></li>
+            <li><a href="https://github.com/hndnacar/martur-zaman-makinesi" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+    </nav>
+
+    <header class="showcase-hero">
+        <div class="showcase-hero-inner">
+            <div class="showcase-icon-badge" aria-hidden="true">
+                🏭
+                <span>3D TWIN</span>
+            </div>
+            <span class="badge">3D Dijital İkiz • Three.js, Flask &amp; On-Premise AI</span>
+            <h1>Martur <span>Zaman Makinesi</span> Vitrini</h1>
+            <p class="showcase-subtitle">
+                Otomotiv koltuk üretim hatları (JIS/JIT) için 4 özgün istasyon, animasyonlu fabrika operatörleri, otonom AGV aracı, 48 saatlik darboğaz zaman makinesi, OEM JIS SLA finans motoru ve 90 günlük kurumsal vardiya hafızasını bir araya getiren 3D Sanal İkiz platformunun tüm ekran görüntüleri.
+            </p>
+            <div class="showcase-actions">
+                <a href="https://github.com/hndnacar/martur-zaman-makinesi" target="_blank" rel="noopener noreferrer" class="btn-main">GitHub Deposunu İncele</a>
+                <a href="index.html#projects" class="btn-outline">← Portföye Dön</a>
+            </div>
+            <div class="showcase-stats">
+                <div class="stat-chip">
+                    <strong>6</strong>
+                    <span>Ekran Görüntüsü</span>
+                </div>
+                <div class="stat-chip">
+                    <strong>4 İstasyon</strong>
+                    <span>3D Sanal İkiz</span>
+                </div>
+                <div class="stat-chip">
+                    <strong>48 Saat</strong>
+                    <span>Zaman Makinesi</span>
+                </div>
+                <div class="stat-chip">
+                    <strong>3 Tesis</strong>
+                    <span>OEM JIS Senaryosu</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="screenshots" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Uygulama İçi Ekran Görüntüleri</h2>
+
+            <div class="filter-bar" role="tablist" aria-label="Ekran kategorileri">
+                <button class="filter-btn active" data-filter="all">Tümü (6)</button>
+                <button class="filter-btn" data-filter="twin">3D Sanal İkiz &amp; Alarm (3)</button>
+                <button class="filter-btn" data-filter="management">Yönetim Merkezi &amp; Analiz (3)</button>
+            </div>
+
+            <div class="gallery-grid desktop-grid" id="gallery-grid">
+                <article class="screen-card" data-category="twin" data-index="0">
+                    <div class="desktop-frame">
+                        <img src="images/martur-zaman-makinesi/01-nominal-digital-twin.png" alt="Canlı 3D Fabrika Sanal İkizi Nominal Durum" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">01</span>
+                            <h3>Canlı 3D Sanal İkiz (Nominal Akış · T+0s)</h3>
+                        </div>
+                        <p>4 istasyonlu otomotiv koltuk üretim hattı, animasyonlu operatörler, devriye gezen vardiya mühendisi, aşamalı dönüşen koltuklar (metal iskelet → sarı sünger → kılıflı koltuk) ve canlı 3D tavan Andon ekranı.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="twin" data-index="1">
+                    <div class="desktop-frame">
+                        <img src="images/martur-zaman-makinesi/02-bottleneck-alarm-cards.png" alt="24 Saat Sonrası Darboğaz Alarmı ve Müdahale Kartları" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">02</span>
+                            <h3>Zaman Makinesi: T+24s Darboğaz Alarmı &amp; 3 Karar Kartı</h3>
+                        </div>
+                        <p>Zaman sürgüsü ileri sarıldığında ST-03 istasyonu kırmızı alarma geçer, OEM JIS SLA ve -14.630 € risk görünür ve altta 3 karşı-olgusal (What-If) müdahale kartı otomatik açılır.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="twin" data-index="2">
+                    <div class="desktop-frame">
+                        <img src="images/martur-zaman-makinesi/04-dark-control-room.png" alt="Karanlık Kontrol Odası Modu ve AI Karar Doğrulaması" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">03</span>
+                            <h3>Karanlık Kontrol Odası Modu (AI Korumada · +14.180 €)</h3>
+                        </div>
+                        <p>Önleyici Servo Kalibrasyonu uygulandığında tüm istasyonlar yeşile döner, OEE %95.4 ve OEM JIS SLA %99.5 seviyesinde korunarak +14.180 € net kazanç doğrulanır.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="management" data-index="3">
+                    <div class="desktop-frame">
+                        <img src="images/martur-zaman-makinesi/03-management-drawer-finance.png" alt="Yönetim Karar Merkezi Finansal Projeksiyon ve 48 Saatlik OEE Grafiği" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">04</span>
+                            <h3>Yönetim Merkezi: Finans &amp; 48s OEE Tahmin Grafiği</h3>
+                        </div>
+                        <p>3D sahneyi kapatmadan açılan yan çekmecede Müdahalesiz vs. Aktif Plan 48 saatlik OEE eğrisi, %3151 ROI, +148 kg CO₂ kazanımı ve Yönetici Karşılaştırma Matrisi.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="management" data-index="4">
+                    <div class="desktop-frame">
+                        <img src="images/martur-zaman-makinesi/05-shift-memory-whatif.png" alt="90 Günlük Kurumsal Vardiya Hafızası ve What-If Simülatörü" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">05</span>
+                            <h3>90 Günlük Vardiya Hafızası &amp; What-If Simülatörü</h3>
+                        </div>
+                        <p>Geçmiş benzer arızaların eşleşme yüzdesi ve kanıtlanmış çözümleri ile Ortam Nemi, OEM Sipariş Yükü, Birim Katkı Payı ve OEM Gecikme Cezası canlı duyarlılık sürgüleri.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="management" data-index="5">
+                    <div class="desktop-frame">
+                        <img src="images/martur-zaman-makinesi/06-kutahya-approval-workorder.png" alt="Kütahya Sünger Hattı Senaryosu ve Karar Onay İş Emri Ekranı" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">06</span>
+                            <h3>Çoklu Tesis (Kütahya HAT B-04) &amp; İş Emri Onayı</h3>
+                        </div>
+                        <p>Kütahya Sünger &amp; Montaj tesisi senaryosu seçili iken rol bazlı karar onayı, otomatik MF-WO iş emri oluşturma ve denetim izi (Audit Trail) kaydı.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech-summary" class="showcase-summary">
+        <div class="container">
+            <h2 class="section-title">Teknoloji, AI Mimarisi &amp; Güvenlik</h2>
+            <div class="showcase-summary-grid">
+                <div class="summary-card">
+                    <h3>Teknoloji Yığını</h3>
+                    <p>Three.js (WebGL &amp; OrbitControls), Python 3, Flask, Chart.js, Ollama (Qwen3:8b), python-dotenv, HTML5, CSS3 ve modern vanilla JavaScript ile hem sunucu hem doğrudan <code>file://</code> modunda çalışır.</p>
+                </div>
+                <div class="summary-card">
+                    <h3>Hibrit On-Premise AI</h3>
+                    <p>Yerel Ollama REST API üzerinden fabrika verilerini dış buluta çıkarmadan çalışır; opsiyonel kurumsal LLM API desteği sunar ve çevrimdışı ortamda deterministik alan-uzmanı karar motoruyla kesintisiz devam eder.</p>
+                </div>
+                <div class="summary-card">
+                    <h3>Güvenlik &amp; Gizlilik</h3>
+                    <p>Sıfır gömülü gizli bilgi prensibiyle tüm anahtarlar <code>.env</code> dosyasından okunur ve <code>.gitignore</code> ile korunur; HTTP güvenlik başlıkları ve indirilebilir HTML raporlarda XSS koruması aktiftir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Kapat">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Önceki">&#8249;</button>
+        <div class="lightbox-inner">
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption">
+                <h4 id="lightbox-title"></h4>
+                <p id="lightbox-desc"></p>
+            </div>
+        </div>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Sonraki">&#8250;</button>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="showcase-actions">
+                <a href="https://github.com/hndnacar/martur-zaman-makinesi" target="_blank" rel="noopener noreferrer" class="btn-main">GitHub Deposuna Git</a>
+                <a href="index.html#projects" class="btn-outline">← Tüm Projelere Dön</a>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Handan Acar • Geleceği Kodlayarak İnşa Ediyoruz</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Halka imleç
+        const cursor = document.querySelector("#cursor-outline");
+        window.addEventListener("mousemove", (e) => {
+            cursor.style.left = e.clientX - 15 + "px";
+            cursor.style.top = e.clientY - 15 + "px";
+        });
+
+        document.querySelectorAll('a, button, .screen-card').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                cursor.style.transform = "scale(1.8)";
+                cursor.style.background = "rgba(0, 209, 178, 0.1)";
+            });
+            item.addEventListener('mouseleave', () => {
+                cursor.style.transform = "scale(1)";
+                cursor.style.background = "transparent";
+            });
+        });
+
+        // Kategori filtreleme
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const cards = Array.from(document.querySelectorAll('.screen-card'));
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+                cards.forEach(card => {
+                    const match = filter === 'all' || card.getAttribute('data-category') === filter;
+                    card.classList.toggle('hidden', !match);
+                });
+            });
+        });
+
+        // Lightbox
+        const lightbox = document.getElementById('lightbox');
+        const lbImg = document.getElementById('lightbox-img');
+        const lbTitle = document.getElementById('lightbox-title');
+        const lbDesc = document.getElementById('lightbox-desc');
+        let currentIdx = 0;
+
+        function getVisibleCards() {
+            return cards.filter(c => !c.classList.contains('hidden'));
+        }
+
+        function showLightboxByCard(card) {
+            const visible = getVisibleCards();
+            currentIdx = visible.indexOf(card);
+            const img = card.querySelector('img');
+            const badge = card.querySelector('.step-badge').textContent;
+            const title = card.querySelector('h3').textContent;
+            const desc = card.querySelector('p').textContent;
+
+            lbImg.src = img.src;
+            lbImg.alt = img.alt;
+            lbTitle.textContent = `${badge}. ${title}`;
+            lbDesc.textContent = desc;
+
+            lightbox.classList.add('open');
+            lightbox.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('open');
+            lightbox.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        function navigateLightbox(step) {
+            const visible = getVisibleCards();
+            if (!visible.length) return;
+            currentIdx = (currentIdx + step + visible.length) % visible.length;
+            showLightboxByCard(visible[currentIdx]);
+        }
+
+        cards.forEach(card => {
+            card.addEventListener('click', () => showLightboxByCard(card));
+        });
+
+        document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+        document.getElementById('lightbox-prev').addEventListener('click', () => navigateLightbox(-1));
+        document.getElementById('lightbox-next').addEventListener('click', () => navigateLightbox(1));
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('open')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') navigateLightbox(1);
+            if (e.key === 'ArrowLeft') navigateLightbox(-1);
+        });
+    </script>
+</body>
+</html>

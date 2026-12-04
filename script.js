@@ -89,10 +89,36 @@ const projectData = {
         link: ""
     },
     digitaltwin: {
-        title: "Üretim Hattı Dijital İkizi (Digital Twin) ve Zaman Makinesi",
-        desc: "<br><strong>Durum (Situation):</strong> Üretim hatlarında yaşanabilecek darboğazları ve verimlilik (OEE) kayıplarını arıza gerçekleşmeden önce öngörebilmek için Dijital İkiz (Digital Twin) teknolojisi büyük önem taşıyor. Şirket bünyesinde bu alanda bilgi sahibi olduğum NVIDIA Omniverse ve Isaac Sim teknolojileri kullanılıyor; ancak kişisel bilgisayar donanımım bu yüksek kaynak gerektiren platformları çalıştırmaya elverişli değildi.<br><br><strong>Görev (Task):</strong> NVIDIA Omniverse ve Isaac Sim tabanlı dijital ikiz mimarisindeki canlı 3D fabrika takibi, istasyon telemetrisi, kestirimci darboğaz tespiti ve 'what-if' müdahale analizi prensiplerini standart donanımlarda da sorunsuz çalışabilecek web tabanlı bir Digital Twin çözümüne dönüştürmeyi amaçladım.<br><br><strong>Eylem (Action):</strong> Python Flask, Three.js (WebGL) ve OrbitControls kullanarak 4 istasyonlu (Metal İskelet Kaynak, Sünger Döküm, Kılıf Dikim, Final Montaj) hareketli konveyör, 6 eksenli robot kollar ve Andon ikaz kulelerinden oluşan 360° etkileşimli 3D dijital ikizi tasarladım. T+0 ile T+48 saat aralığında ileri sarılabilen zaman makinesi sürgüsü, canlı OEE/çevrim süresi/kuyruk metrikleri, önleyici bakım ve dinamik hat dengeleme karar kartları ile yerel Ollama (Qwen3) LLM destekli kök neden analiz günlüğünü sisteme entegre ettim.<br><br><strong>Sonuç (Result):</strong> Ağır GPU bağımlılığı olmadan her bilgisayarda çalışabilen bir 3D üretim hattı dijital ikizi prototipi geliştirildi; olası hat darboğazlarının ve farklı operasyonel kararların OEE, üretim kaybı ve finansal etkilerinin önceden simüle edilebilmesi sağlandı.",
-        tech: "Digital Twin, Three.js, WebGL, Python, Flask, Ollama (Qwen3), HTML5, CSS3, JavaScript, NVIDIA Omniverse & Isaac Sim (Bilgi Birikimi)",
-        link: ""
+        title: "Martur Fompak | Üretim Hattının Hafızası & Zaman Makinesi (3D Sanal İkiz)",
+        desc: `
+            <div class="modal-lead">
+                <strong>Martur Zaman Makinesi</strong>, otomotiv Tier-1 koltuk üretim hatlarını (JIS/JIT) arıza sonrası müdahale eden reaktif yapıdan çıkarıp <strong>48 saat sonrasını görebilen proaktif bir 3D Sanal İkiz ve Yönetim Karar Destek Kokpitine</strong> dönüştürmek için <strong>Three.js (WebGL)</strong>, <strong>Python Flask</strong>, <strong>Chart.js</strong> ve yerel <strong>Ollama LLM</strong> ile geliştirilmiştir.
+            </div>
+            <h4 class="modal-section-title">Temel Özellikler ve Modüller</h4>
+            <ul class="modal-feature-list">
+                <li><strong>Canlı 3D Fabrika Sanal İkizi (Three.js):</strong> 4 özgün üretim istasyonu (ST-01 Metal İskelet Kaynak + kıvılcım, ST-02 Isıtmalı Sünger Kürleme Tüneli, ST-03 Kılıf Dikim &amp; Giydirme + kumaş rulo ünitesi, ST-04 Optik Lazer Kalite Kapısı), animasyonlu fabrika operatörleri, devriye gezen vardiya mühendisi, arka koridorda hareket eden otonom AGV aracı, aşamalı dönüşen koltuklar (metal iskelet → sarı sünger → kılıflı koltuk) ve canlı 3D tavan Andon panosu.</li>
+                <li><strong>48 Saatlik Zaman Makinesi &amp; Karşı-Olgusal Müdahale Kartları:</strong> Zaman sürgüsü ve <em>▶ Oynat</em> animasyonuyla T+0'dan T+48 saate kadar oluşacak darboğazlar önceden izlenir; risk eşiği geçildiğinde açılan 3 karar kartıyla (Önleyici Bakım, Dinamik Paralel Hücre Dengeleme ve yüksek rework riskli Hat Hızı +%10) gerçek hatta dokunmadan etki analizi yapılır.</li>
+                <li><strong>Çoklu Tesis &amp; OEM Program Senaryoları:</strong> Bursa Ana Tesis (HAT A-01 · OEM-1 B-SUV Ön Koltuk JIS), Kütahya Sünger &amp; Montaj (HAT B-04 · OEM-2 C-Segment Arka Koltuk) ve Bursa Metal &amp; İskelet (HAT C-02 · OEM-3 Ticari Modüler) hatları arasında anlık geçiş.</li>
+                <li><strong>Yönetim Karar Merkezi Çekmecesi (Finans &amp; 48s Grafik):</strong> 3D sahneyi kapatmadan açılan yan çekmecede Chart.js destekli 48 saatlik Müdahalesiz vs. Aktif OEE tahmin grafiği, ROI (%), CO₂ kazanımı (kg) ve 3 senaryolu Yönetici Karşılaştırma Matrisi.</li>
+                <li><strong>90 Günlük Kurumsal Vardiya Hafızası &amp; Canlı What-If Simülatörü:</strong> Geçmiş benzer vardiya olaylarını (% eşleşme skoru ve kanıtlanmış çözümleriyle) sunar; Ortam Nemi, OEM Sipariş Yükü, Birim Koltuk Katkı Payı (€) ve OEM Gecikme Cezası (€) sürgüleriyle canlı duyarlılık analizi yapar.</li>
+                <li><strong>Yönetici AI Danışmanı, Karar Onayı &amp; Kurul Raporu:</strong> Hazır kurul soruları/serbest Q&amp;A, rol bazlı karar onayıyla otomatik <code>MF-WO-YYYYMMDD-XXX</code> iş emri denetim izi (Audit Trail) ve tek tıkla yazdırılabilir HTML/PDF Yönetici Kurulu Raporu indirme.</li>
+                <li><strong>Çift Modlu Çalışma:</strong> Hem <code>python app.py</code> (Flask + Ollama) üzerinden hem de kurulumsuz olarak doğrudan <code>index.html</code> (<code>file://</code>) açılışında dahili yerel motorla kesintisiz çalışır.</li>
+            </ul>
+            <h4 class="modal-section-title">Üretim &amp; Yönetim Metrikleri (OEE · OEM JIS SLA · Finans)</h4>
+            <ul class="modal-feature-list">
+                <li><strong>OEM JIS SLA (%):</strong> Otomobil üreticisinin (OEM) montaj bandındaki araç sırasına göre tam sıralı (Just-In-Sequence) ve sözleşmeye (SLA) uygun teslimat güvencesini ölçer; gecikme durumunda doğacak OEM hat duruş cezası riskini önceden hesaplar.</li>
+                <li><strong>Hat Verimliliği (OEE) &amp; İstasyon Kuyruğu (WIP):</strong> Kullanılabilirlik × Performans × Kalite skoru ile her istasyonun çevrim süresi (sn) ve önünde bekleyen ara stok (kuyruk) yığılmasını canlı takip eder.</li>
+                <li><strong>Net Finansal Etki (€) &amp; Yıllık Ölçek:</strong> Kayıp koltuk adedi, birim katkı payı (88 €) ve OEM gecikme cezası (45 €/koltuk) üzerinden müdahalesiz zararı ve önleyici kararların net € kazancını şeffaf biçimde sunar.</li>
+            </ul>
+            <h4 class="modal-section-title">Yapay Zeka Mimarisi ve Güvenlik</h4>
+            <p class="modal-subtext">Sistem 3 kademeli hibrit AI mimarisiyle çalışır: öncelikli olarak on-premise yerel <code>Ollama</code> REST API'sine bağlanır, opsiyonel olarak <code>.env</code> üzerinden OpenAI-uyumlu kurumsal API destekler ve çevrimdışı modda deterministik alan-uzmanı motoruna geçer. Tüm yapılandırma <code>.env</code> ve <code>.gitignore</code> ile korunur; kaynak kodda sabit gizli anahtar bulunmaz ve HTTP güvenlik başlıkları ile XSS koruması aktiftir.</p>
+            <div class="modal-callout">
+                <strong>Kurumsal Entegrasyon Notu:</strong> Bu sürüm, NVIDIA Omniverse &amp; Isaac Sim yaklaşımlarının standart donanımlara taşınmış web tabanlı 3D Dijital İkiz prototipidir (sentetik/parametrik simülasyon verisi kullanır). Sonraki fazlarda PLC/OPC-UA sensör akışları ve MCP sunucuları üzerinden SAP PM/MES sistemlerine bağlanacak şekilde modüler tasarlanmıştır.
+            </div>
+        `,
+        tech: "Three.js (WebGL), Python, Flask, Chart.js, Ollama (Qwen3), HTML5, CSS3, JavaScript, On-Premise AI, Digital Twin, What-If Simulation, NVIDIA Omniverse & Isaac Sim (Bilgi Birikimi)",
+        link: "martur-zaman-makinesi.html",
+        github: "https://github.com/hndnacar/martur-zaman-makinesi"
     },
     seatevo: {
         title: "Seat Evo: AI Vision ve Otomotiv Koltuk Simülasyonu",
