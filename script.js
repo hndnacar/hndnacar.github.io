@@ -1,4 +1,33 @@
 const projectData = {
+    onkotakip: {
+        title: "OnkoTakip+: Yapay Zeka Destekli Onkoloji Tedavi ve Sağlık Takip Uygulaması",
+        desc: `
+            <div class="modal-lead">
+                <strong>OnkoTakip+</strong>, onkoloji tedavi sürecindeki hastaların tıbbi süreçlerini düzenli biçimde takip etmelerine, yapay zeka destekli duygusal destek almalarına ve günlük yaşamlarını kolaylaştırmalarına yardımcı olmak amacıyla <strong>Flutter</strong> ve <strong>Firebase</strong> ile geliştirilmiş bütüncül bir mobil sağlık uygulamasıdır.
+            </div>
+            <h4 class="modal-section-title">Temel Özellikler ve Modüller</h4>
+            <ul class="modal-feature-list">
+                <li><strong>Kimlik Doğrulama & Hesap Yönetimi:</strong> Karşılama, Giriş Yap, Kayıt Ol ve Şifre Sıfırlama akışları (Firebase Auth) ile 81 il destekli Cloud Firestore profil kaydı.</li>
+                <li><strong>Ana Sayfa & Yapay Zeka Duygu Asistanı:</strong> <em>Gemini 2.5 Flash</em> entegrasyonuyla onkoloji hastalarına özel empatik Türkçe sohbet desteği, hızlı duygu seçimi, son 7 günlük Duygu Geçmişi arşivi, Günlük Notlarım ve Günün Enerjisi (animasyonlu nefes egzersizi, olumlama kartları, farkındalık görevleri).</li>
+                <li><strong>Tedavi Takip Modülü:</strong> Kanser türü, hastalık evresi ve tedavi protokolü gibi klinik bilgiler; vücut ağırlığı, su tüketimi ve iştah gibi fiziksel parametreler ile zaman damgalı İlaç Rehberim ve Yan Etki/Semptom günlüğü.</li>
+                <li><strong>Kemo & Radyo Takvimi:</strong> Kemoterapi kür ve radyoterapi seans hedefleri, yüzdelik ilerleme çubukları, sıradaki tedavi geri sayımı ve seans bazlı hasta/doktor notları.</li>
+                <li><strong>Rapor & Belgeler (PDF + NLP Analiz Motoru):</strong> Cihazdan PDF tıbbi rapor yükleme, metin çıkarma ve kritik, metabolik veya iyileşme belirteçlerini tespit ederek doktora sorulabilecek otomatik soru önerileri üretme.</li>
+                <li><strong>Aynı Yolculuktayız (Anonim Topluluk):</strong> Kullanıcıların tedavi yolculuğu hikayelerini "Anonim Savaşçı" rumuzuyla diğer hastalarla güvenli biçimde paylaşabilmesi.</li>
+                <li><strong>Doktor Takvimi:</strong> Takvim üzerinden gün seçerek doktor adı, hastane ve saat bilgileriyle randevu planlama ve takip.</li>
+                <li><strong>Mini & Bilişsel Oyunlar ("Eğlence Vakti"):</strong> Tedavi sürecinde odaklanmayı destekleyen 5 egzersiz: Hafıza Oyunu, Dikkat Testi, Kelime Egzersizi, Mit mi Gerçek mi? ve Hız Testi.</li>
+                <li><strong>Sağlık Haritası (Google Maps & Places API):</strong> Türkiye'nin 81 ilini kapsayan harita görünümü, kayıtlı şehre otomatik odaklanma ve yakındaki Hastane, Doktor ve Eczaneler için tek dokunuşla filtreleme.</li>
+                <li><strong>Profilim:</strong> Kişisel bilgilerin ve anonim yolculuk hikayesinin anlık güncellenmesi.</li>
+            </ul>
+            <h4 class="modal-section-title">Güvenlik ve Mimari</h4>
+            <p class="modal-subtext">Tüm API anahtarları (<code>GEMINI_API_KEY</code>, <code>GOOGLE_MAPS_API_KEY</code>) ve Firebase yapılandırma dosyaları (<code>.env</code>, <code>google-services.json</code>, <code>GoogleService-Info.plist</code>) <code>.gitignore</code> ile sürüm kontrolü dışında tutulmuştur; kaynak kodda sabit (hardcoded) API anahtarı bulunmamaktadır.</p>
+            <div class="modal-callout">
+                <strong>Tıbbi Sorumluluk Reddi:</strong> OnkoTakip+ yalnızca bilgilendirme, kişisel takip ve duygusal destek amaçlıdır. Yapay zeka yanıtları ve NLP rapor özetleri tıbbi tanı veya tedavi tavsiyesi niteliği taşımaz; uzman hekim görüşünün yerine geçmez.
+            </div>
+        `,
+        tech: "Flutter, Dart (3.8+), Material 3, Firebase Auth, Cloud Firestore, Firebase Storage, Google Gemini 2.5 Flash, Google Maps & Places API, Syncfusion Flutter PDF, NLP Analiz Motoru, flutter_dotenv, Provider, fl_chart, Lottie, Audioplayers",
+        link: "onkotakip.html",
+        github: "https://github.com/hndnacar/onto_takip_app"
+    },
     kurumsalasistan: {
         title: "Kurumsal Agentic Asistan: LangGraph, FastMCP & Langfuse Platformu",
         desc: "<br><strong>Durum (Situation):</strong> Kurum içi envanter/depo operasyonları ile İnsan Kaynakları izin ve politika süreçleri farklı sistemlere ve dokümanlara dağılmış durumdaydı; bu verilere yapay zeka ajanları üzerinden yetki kontrollü, insan onaylı ve izlenebilir biçimde erişecek uçtan uca bir kurumsal mimariye ihtiyaç vardı.<br><br><strong>Görev (Task):</strong> Resmi Python MCP SDK (FastMCP) tabanlı güvenli araç sunucularını, LangGraph supervisor/router çoklu ajan orkestrasyonunu, FAISS-Ollama RAG katmanını, gözlemlenebilirliği ve tek sayfalık web/CLI istemcilerini Docker Compose altında birleştiren üretime hazır bir kurumsal agentic platform geliştirmeyi hedefledim.<br><br><strong>Eylem (Action):</strong> JWT/Bearer kimlik doğrulaması ve 'yetkili' rol bazlı erişim kontrolüne sahip iki ayrı FastMCP sunucusu (240 kayıtlı Envanter ve 25 çalışanlı İK SQLite veri katmanı) tasarlayıp MCP Inspector ile doğruladım. LangGraph üzerinde mesajları Envanter, İK (MCP + FAISS & Ollama Embeddings RAG) ve Genel uzman ajanlarına yönlendiren; geçici araç hatalarında en fazla 2 kez yeniden deneme/geri dönüş yapan, yazma işlemlerinden önce interrupt() ile insan onayı (Human-in-the-Loop) alan ve SQLite checkpointer ile oturum hafızasını koruyan bir grafik kurdum. config.yaml ile Ollama (Llama 3.2) ve Gemini 2.5 Flash arasında geçiş desteği, FastAPI /chat API'si ile statik web sohbet arayüzü, session_id bazlı self-hosted Langfuse izleme, 40 soruluk benchmark değerlendirme hattı ve 35 testli GitHub Actions CI/CD sürecini Docker Compose (5 servis) üzerinde devreye aldım.<br><br><strong>Sonuç (Result):</strong> Yetkisiz veri değişikliklerini engelleyen, her yazma adımını kullanıcı onayına bağlayan, tüm ajan/tool adımlarını Langfuse üzerinde oturum bazında takip edebilen ve 35 pytest testi ile tam CI doğrulamasından geçen uçtan uca bir kurumsal yapay zeka asistanı platformu ortaya çıktı.",
@@ -84,12 +113,32 @@ function openProject(id) {
     const modal = document.getElementById('project-modal');
     const body = document.getElementById('modal-body');
 
+    const isStructuredDesc = project.desc.includes('modal-lead') || project.desc.includes('modal-feature-list');
+    const descMarkup = isStructuredDesc
+        ? `<div class="modal-desc-structured">${project.desc}</div>`
+        : `<p class="modal-desc-plain"><strong>Açıklama:</strong> ${project.desc}</p>`;
+
+    const isExternalLink = project.link && /^https?:\/\//i.test(project.link);
+    const linkTarget = isExternalLink ? ' target="_blank" rel="noopener noreferrer"' : '';
+    const primaryBtn = project.link !== "#"
+        ? `<a href="${project.link || '#'}"${linkTarget} class="btn-main">Projeye Git</a>`
+        : "";
+    const githubBtn = project.github
+        ? `<a href="${project.github}" target="_blank" rel="noopener noreferrer" class="btn-outline">GitHub Deposu</a>`
+        : "";
+
     body.innerHTML = `
         <div class="project-details">
             <h2>${project.title}</h2>
-            <p><strong>Açıklama:</strong> ${project.desc}</p>
-            <p><strong>Kullanılan Teknolojiler:</strong> ${project.tech}</p>
-            ${project.link !== "#" ? `<a href="${project.link || '#'}" target="_blank" class="btn-main">Projeye Git</a>` : ""}
+            ${descMarkup}
+            <div class="modal-tech-box">
+                <strong>Kullanılan Teknolojiler:</strong>
+                <span>${project.tech}</span>
+            </div>
+            <div class="modal-actions">
+                ${primaryBtn}
+                ${githubBtn}
+            </div>
         </div>
     `;
     modal.style.display = "block";
@@ -98,6 +147,15 @@ function openProject(id) {
     const modalContent = modal.querySelector('.modal-content');
     if (modalContent) modalContent.scrollTop = 0;
 }
+
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        const modal = document.getElementById('project-modal');
+        if (modal && modal.style.display === 'block') {
+            closeProject();
+        }
+    }
+});
 
 function closeProject() {
     document.getElementById('project-modal').style.display = "none";

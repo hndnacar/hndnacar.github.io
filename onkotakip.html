@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnkoTakip+ Ekran Görüntüleri | Handan Acar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="cursor-outline"></div>
+
+    <nav>
+        <a href="index.html" class="logo" style="text-decoration:none; color:inherit;">HANDAN<span>ACAR</span></a>
+        <ul>
+            <li><a href="index.html#projects">← Projelere Dön</a></li>
+            <li><a href="#screenshots">Ekran Görüntüleri</a></li>
+            <li><a href="#tech-summary">Mimari & Güvenlik</a></li>
+            <li><a href="https://github.com/hndnacar/onto_takip_app" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+    </nav>
+
+    <header class="showcase-hero">
+        <div class="showcase-hero-inner">
+            <div class="showcase-logo-wrap">
+                <img src="images/onkotakip/OnkoTakipLogo.png" alt="OnkoTakip+ Logo">
+            </div>
+            <span class="badge">Mobil Uygulama • Flutter &amp; Yapay Zeka</span>
+            <h1>OnkoTakip<span>+</span> Uygulama Vitrini</h1>
+            <p class="showcase-subtitle">
+                Onkoloji tedavi sürecindeki hastalar için Flutter, Firebase, Gemini 2.5 Flash Duygu Asistanı, PDF/NLP rapor analizi, kemo-radyo takvimi, 81 il destekli sağlık haritası ve bilişsel oyunları tek çatı altında sunan mobil uygulamanın tüm ekran görüntüleri.
+            </p>
+            <div class="showcase-actions">
+                <a href="https://github.com/hndnacar/onto_takip_app" target="_blank" rel="noopener noreferrer" class="btn-main">GitHub Deposunu İncele</a>
+                <a href="index.html#projects" class="btn-outline">← Portföye Dön</a>
+            </div>
+            <div class="showcase-stats">
+                <div class="stat-chip">
+                    <strong>13</strong>
+                    <span>Ekran Görüntüsü</span>
+                </div>
+                <div class="stat-chip">
+                    <strong>10</strong>
+                    <span>Ana Modül</span>
+                </div>
+                <div class="stat-chip">
+                    <strong>81 İl</strong>
+                    <span>Harita Desteği</span>
+                </div>
+                <div class="stat-chip">
+                    <strong>Gemini 2.5</strong>
+                    <span>Duygu Asistanı</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="screenshots" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Uygulama İçi Ekran Görüntüleri</h2>
+
+            <div class="filter-bar" role="tablist" aria-label="Ekran kategorileri">
+                <button class="filter-btn active" data-filter="all">Tümü (13)</button>
+                <button class="filter-btn" data-filter="auth">Giriş &amp; Kayıt (3)</button>
+                <button class="filter-btn" data-filter="core">Ana Sayfa &amp; Tedavi (6)</button>
+                <button class="filter-btn" data-filter="support">Topluluk, Oyunlar &amp; Harita (4)</button>
+            </div>
+
+            <div class="gallery-grid" id="gallery-grid">
+                <article class="screen-card" data-category="auth" data-index="0">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/01_karsilama.png" alt="OnkoTakip+ Karşılama Ekranı" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">01</span>
+                            <h3>Karşılama Ekranı</h3>
+                        </div>
+                        <p>Uygulama logosu, karşılama mesajı ile Giriş Yap ve Kayıt Ol yönlendirmeleri.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="auth" data-index="1">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/02_giris_yap.png" alt="OnkoTakip+ Giriş Yap Ekranı" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">02</span>
+                            <h3>Giriş Yap</h3>
+                        </div>
+                        <p>Firebase Authentication ile güvenli oturum açma ve şifre sıfırlama bağlantısı.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="auth" data-index="2">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/03_kayit_ol.png" alt="OnkoTakip+ Kayıt Ol Ekranı" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">03</span>
+                            <h3>Kayıt Ol</h3>
+                        </div>
+                        <p>Ad, soyad, cinsiyet, 81 il şehir seçimi, yaş ve hesap bilgileriyle Cloud Firestore kaydı.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="core" data-index="3">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/04_ana_sayfa.png" alt="OnkoTakip+ Ana Sayfa ve Duygu Asistanı" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">04</span>
+                            <h3>Ana Sayfa &amp; Duygu Asistanı</h3>
+                        </div>
+                        <p>Gemini 2.5 Flash destekli empatik sohbet asistanı, hızlı duygu seçimi, günlük notlar ve nefes/olumlama araçları.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="core" data-index="4">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/05_yan_menu.png" alt="OnkoTakip+ Yan Menü" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">05</span>
+                            <h3>Yan Menü (Drawer)</h3>
+                        </div>
+                        <p>Aktif kullanıcı bilgileri ve tüm onkoloji takip modüllerine tek dokunuşla erişim menüsü.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="core" data-index="5">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/06_tedavi_takip.png" alt="OnkoTakip+ Tedavi Takip Modülü" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">06</span>
+                            <h3>Tedavi Takip Modülü</h3>
+                        </div>
+                        <p>Klinik bilgiler, fiziksel parametreler (kilo, su, iştah), ilaç rehberi ve yan etki/semptom geçmişi.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="core" data-index="6">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/12_kemo_radyo.png" alt="OnkoTakip+ Kemo ve Radyo Takvimi" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">07</span>
+                            <h3>Kemo &amp; Radyo Takvimi</h3>
+                        </div>
+                        <p>Kemoterapi kür ve radyoterapi seans ilerleme çubukları, kalan gün sayacı ve tedavi geçmişi notları.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="core" data-index="7">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/07_rapor_belgeler.png" alt="OnkoTakip+ Rapor ve Belgeler" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">08</span>
+                            <h3>Rapor &amp; Belgeler (NLP)</h3>
+                        </div>
+                        <p>PDF tıbbi rapor yükleme, metin çıkarma ve NLP analiz motoru ile doktora sorulacak soru önerileri.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="core" data-index="8">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/09_doktor_takvimi.png" alt="OnkoTakip+ Doktor Takvimi" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">09</span>
+                            <h3>Doktor Takvimi</h3>
+                        </div>
+                        <p>Tarih seçerek doktor adı, hastane ve saat bilgileriyle randevu planlama ve günlük liste görünümü.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="support" data-index="9">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/08_ayni_yolculuktayiz.png" alt="OnkoTakip+ Aynı Yolculuktayız" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">10</span>
+                            <h3>Aynı Yolculuktayız</h3>
+                        </div>
+                        <p>Hastaların yolculuk hikayelerini "Anonim Savaşçı" rumuzlarıyla güvenle paylaştığı topluluk akışı.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="support" data-index="10">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/10_mini_oyunlar.png" alt="OnkoTakip+ Mini ve Bilişsel Oyunlar" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">11</span>
+                            <h3>Mini &amp; Bilişsel Oyunlar</h3>
+                        </div>
+                        <p>Hafıza Oyunu, Dikkat Testi, Kelime Egzersizi, Mit mi Gerçek mi? ve Hız Testi ile zihin egzersizleri.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="support" data-index="11">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/11_google_maps.png" alt="OnkoTakip+ Sağlık Haritası" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">12</span>
+                            <h3>Sağlık Haritası</h3>
+                        </div>
+                        <p>Google Maps ve Places API ile 81 ilde yakındaki Hastane, Doktor ve Eczaneleri anlık haritada arama.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="support" data-index="12">
+                    <div class="phone-frame">
+                        <img src="images/onkotakip/13_profil.png" alt="OnkoTakip+ Profilim Ekranı" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">13</span>
+                            <h3>Profilim</h3>
+                        </div>
+                        <p>Kişisel bilgilerin anlık düzenlenmesi ve anonim topluluk hikayesinin yönetimi.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech-summary" class="showcase-summary">
+        <div class="container">
+            <h2 class="section-title">Teknoloji, Güvenlik &amp; Notlar</h2>
+            <div class="showcase-summary-grid">
+                <div class="summary-card">
+                    <h3>Teknoloji Yığını</h3>
+                    <p>Flutter &amp; Dart (3.8+), Material 3, Firebase Auth, Cloud Firestore, Firebase Storage, Google Generative AI (Gemini 2.5 Flash), Google Maps &amp; Places API, Syncfusion Flutter PDF, Provider, fl_chart ve Lottie.</p>
+                </div>
+                <div class="summary-card">
+                    <h3>Güvenlik &amp; Gizlilik</h3>
+                    <p>Tüm API anahtarları <code>flutter_dotenv</code> üzerinden yerel <code>.env</code> dosyasından okunur; <code>.env</code>, <code>google-services.json</code> ve <code>GoogleService-Info.plist</code> dosyaları <code>.gitignore</code> ile sürüm kontrolü dışında tutulur.</p>
+                </div>
+                <div class="summary-card">
+                    <h3>Tıbbi Sorumluluk Reddi</h3>
+                    <p>OnkoTakip+ yalnızca bilgilendirme, kişisel takip ve duygusal destek amaçlıdır. Yapay zeka yanıtları ve NLP rapor özetleri tıbbi tanı veya tedavi tavsiyesi yerine geçmez.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Kapat">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Önceki">&#8249;</button>
+        <div class="lightbox-inner">
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption">
+                <h4 id="lightbox-title"></h4>
+                <p id="lightbox-desc"></p>
+            </div>
+        </div>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Sonraki">&#8250;</button>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="showcase-actions">
+                <a href="https://github.com/hndnacar/onto_takip_app" target="_blank" rel="noopener noreferrer" class="btn-main">GitHub Deposuna Git</a>
+                <a href="index.html#projects" class="btn-outline">← Tüm Projelere Dön</a>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Handan Acar • Geleceği Kodlayarak İnşa Ediyoruz</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Halka imleç
+        const cursor = document.querySelector("#cursor-outline");
+        window.addEventListener("mousemove", (e) => {
+            cursor.style.left = e.clientX - 15 + "px";
+            cursor.style.top = e.clientY - 15 + "px";
+        });
+
+        document.querySelectorAll('a, button, .screen-card').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                cursor.style.transform = "scale(1.8)";
+                cursor.style.background = "rgba(0, 209, 178, 0.1)";
+            });
+            item.addEventListener('mouseleave', () => {
+                cursor.style.transform = "scale(1)";
+                cursor.style.background = "transparent";
+            });
+        });
+
+        // Kategori filtreleme
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const cards = Array.from(document.querySelectorAll('.screen-card'));
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+                cards.forEach(card => {
+                    const match = filter === 'all' || card.getAttribute('data-category') === filter;
+                    card.classList.toggle('hidden', !match);
+                });
+            });
+        });
+
+        // Lightbox
+        const lightbox = document.getElementById('lightbox');
+        const lbImg = document.getElementById('lightbox-img');
+        const lbTitle = document.getElementById('lightbox-title');
+        const lbDesc = document.getElementById('lightbox-desc');
+        let currentIdx = 0;
+
+        function getVisibleCards() {
+            return cards.filter(c => !c.classList.contains('hidden'));
+        }
+
+        function showLightboxByCard(card) {
+            const visible = getVisibleCards();
+            currentIdx = visible.indexOf(card);
+            const img = card.querySelector('img');
+            const badge = card.querySelector('.step-badge').textContent;
+            const title = card.querySelector('h3').textContent;
+            const desc = card.querySelector('p').textContent;
+
+            lbImg.src = img.src;
+            lbImg.alt = img.alt;
+            lbTitle.textContent = `${badge}. ${title}`;
+            lbDesc.textContent = desc;
+
+            lightbox.classList.add('open');
+            lightbox.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('open');
+            lightbox.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        function navigateLightbox(step) {
+            const visible = getVisibleCards();
+            if (!visible.length) return;
+            currentIdx = (currentIdx + step + visible.length) % visible.length;
+            showLightboxByCard(visible[currentIdx]);
+        }
+
+        cards.forEach(card => {
+            card.addEventListener('click', () => showLightboxByCard(card));
+        });
+
+        document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+        document.getElementById('lightbox-prev').addEventListener('click', () => navigateLightbox(-1));
+        document.getElementById('lightbox-next').addEventListener('click', () => navigateLightbox(1));
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('open')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') navigateLightbox(1);
+            if (e.key === 'ArrowLeft') navigateLightbox(-1);
+        });
+    </script>
+</body>
+</html>
