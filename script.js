@@ -127,10 +127,35 @@ const projectData = {
         link: ""
     },
     smartdoc: {
-        title: "SmartDoc: Dockerize Çoklu Ajan (Multi-Agent) Kurumsal RAG Platformu",
-        desc: "<br><strong>Durum (Situation):</strong> Kurum içinde İnsan Kaynakları, Satış & Pazarlama ve AI Portal gibi farklı departmanlara ait kurallar, fiyat listeleri ve proje dökümanları dağınık halde bulunuyor; çalışanların departman bazlı doğru bilgiye tek bir merkezi sistemden hızlıca ulaşması ve uygulamanın her ortamda sorunsuz taşınabilir olması gerekiyordu.<br><br><strong>Görev (Task):</strong> Gelen soruları otomatik olarak ilgili departmana yönlendirebilen çoklu ajan (Multi-Agent) RAG mimarisi tasarlamak ve tüm backend ile vektör veritabanı altyapısını Docker ile konteynerleştirerek ortam bağımsız biçimde ayağa kaldırmayı hedefledim.<br><br><strong>Eylem (Action):</strong> LangChain, Google Gemini (2.5 Flash), Hugging Face embeddings ve ChromaDB kullanarak her departman için ayrı vektör koleksiyonları (İK, Satış, AI Portal) ile uzmanlaşmış ajanlar ve merkezi bir yönlendirici (Router Agent) geliştirdim. Python Flask REST API (/api/chat) ve departman bazlı yüzen sohbet pencerelerine sahip 'Merkezi Zeka' web arayüzünü entegre ettim. Docker bilgimi uygulayarak python:3.12-slim tabanlı, katman önbellekleme (layer caching) optimizasyonlu bir Dockerfile ve .dockerignore yapılandırması hazırlayıp uygulamayı vektör veritabanıyla birlikte Docker konteyneri içinde ayağa kaldırdım.<br><br><strong>Sonuç (Result):</strong> Departmanlara özel izole bilgi bankalarıyla halüsinasyonsuz ve net yanıtlar üreten, kurulum karmaşası olmadan Docker üzerinden tek komutla her ortamda çalıştırılabilen ölçeklenebilir bir kurumsal Merkezi Zeka platformu hayata geçirildi.",
-        tech: "Docker, Python, Flask, LangChain, ChromaDB, Google Gemini 2.5 Flash, Hugging Face Embeddings, Multi-Agent Router, RAG, HTML, CSS, JavaScript",
-        link: ""
+        title: "SmartDoc: Kurumsal Dökümanlar İçin Yerel RAG Asistanı",
+        desc: `
+            <div class="modal-lead">
+                <strong>SmartDoc</strong>, kurumsal PDF dökümanlarını (İnsan Kaynakları politikaları, etik ilkeler, teknik üretim kılavuzları, kalite ve İSG prosedürleri vb.) tamamen <strong>yerel dil modelleri (Ollama)</strong>, <strong>çok dilli Hugging Face gömme modelleri</strong> ve <strong>FAISS vektör veritabanı</strong> ile indeksleyip Türkçe soru-cevap yapabilen uçtan uca bir <strong>RAG (Retrieval-Augmented Generation)</strong> platformudur.
+            </div>
+            <h4 class="modal-section-title">Öne Çıkan Özellikler ve Modüller</h4>
+            <ul class="modal-feature-list">
+                <li><strong>%100 Yerel Çalışma &amp; Kurumsal Veri Gizliliği:</strong> PDF metin çıkarma (<code>PyPDFLoader</code>), parçalama (<code>chunk_size=1000</code>, <code>chunk_overlap=200</code>), çok dilli vektörleştirme (<code>paraphrase-multilingual-MiniLM-L12-v2</code>), FAISS araması (<code>k=3</code>) ve Ollama (<code>mistral</code> / <code>llama3.2</code>, <code>temperature=0.0</code>) çıkarımı tamamen yerel makinede çalışır; kurumsal belgeler dış sunuculara gönderilmez.</li>
+                <li><strong>4 Sekmeli Kurumsal Web Paneli (<code>index.html</code>):</strong> Demo giriş doğrulamalı oturum ekranı, model/FAISS/sistem sağlığı kartlarını gösteren <em>Gösterge Paneli</em>, tek tıkla canlı PDF yükleme ve anlık FAISS indeksleme sunan <em>Döküman Yönetimi</em>, departman bazlı eğitim istatistiklerini gösteren <em>İK Raporları</em> ve tek tıkla hafıza sıfırlayan (<code>POST /clear_memory</code>) <em>Sistem Ayarları</em>.</li>
+                <li><strong>Yüzen BI Asistanı &amp; Halüsinasyon Koruması:</strong> Hem sayfa içinden hem sohbet penceresindeki ataş ikonundan PDF yükleyebilir; bağlamda bilgisi bulunmayan sorularda uydurma yanıt yerine <em>"Bu konu hakkında dökümanlarda bilgi bulamadım"</em> reddetme yanıtı üreten sıkı Türkçe sistem istemi ve <em>Kaynaktan Teyitli</em> rozeti sunar.</li>
+                <li><strong>Kullanıcı Geri Bildirimi &amp; Sürekli İyileştirme Döngüsü (SQLite):</strong> Her asistan yanıtının altında 👍/👎 değerlendirme butonları ve isteğe bağlı kısa yorum (300 karakter) alanı bulunur; kayıtlar soru, cevap, getirilen bağlam parçaları, model adı ve zaman damgasıyla yerel <code>feedback/feedback.db</code> dosyasına yazılır (<code>POST /feedback</code>, <code>PATCH /feedback/&lt;id&gt;</code>).</li>
+                <li><strong>Raporlama ve Test Seti Besleme Araçları:</strong> <code>feedback/report.py</code> memnuniyet oranını, en çok 👎 alan soruları ve yorumları raporlar; <code>feedback/export_to_eval.py</code> seçilen olumsuz geri bildirimleri mükerrer kontrolü yaparak <code>category: "from_feedback"</code> etiketiyle doğrudan <code>eval/dataset.json</code> test setine aktarır.</li>
+                <li><strong>Flask REST API &amp; LCEL Boru Hattı:</strong> <code>POST /ask</code>, <code>POST /upload</code>, <code>GET /list_docs</code>, <code>POST /clear_memory</code>, <code>POST /feedback</code> ve <code>PATCH /feedback/&lt;id&gt;</code> uç noktalarıyla tam uçtan uca orkestrasyon sağlar.</li>
+            </ul>
+            <h4 class="modal-section-title">RAGAS Baseline Değerlendirme Sonuçları (45 Soruluk Türkçe Test Seti)</h4>
+            <ul class="modal-feature-list">
+                <li><strong>Cevaplanabilir Sorular (n = 35 | 19 Direct, 16 Multi-hop):</strong> <strong>Context Recall: 0.9024</strong> (Direct: 0.9474, Multi-hop: 0.8490), <strong>Answer Relevancy: 0.8659</strong> (Direct: 0.8634, Multi-hop: 0.8689), <strong>Faithfulness: 0.6793</strong> (Direct: 0.6482, Multi-hop: 0.7162) ve <strong>Context Precision: 0.5048</strong> (Direct: 0.7544, Multi-hop: 0.2083).</li>
+                <li><strong>Cevapsız Sorular — Unanswerable (n = 10):</strong> 7 soruda doğru reddetme (<code>%70.00</code>, Q36, Q38, Q39, Q41–Q44), 3 soruda halüsinasyon (<code>%30.00</code>, Q37, Q40, Q45).</li>
+                <li><strong>Örnek Bilgi Bankası:</strong> <code>MarturFompak2.pdf</code> (İK ve Etik Politikaları, HR-2026-002) ve <code>MarturFompak3.pdf</code> (Teknik Kılavuzlar ve Üretim Süreçleri, TECH-2026-003) belgeleriyle kullanıma hazır FAISS indeksi içerir.</li>
+            </ul>
+            <h4 class="modal-section-title">Gizlilik ve Güvenlik</h4>
+            <p class="modal-subtext">RAGAS yargıç (judge) puanlaması yalnızca isteğe bağlı değerlendirme aşamasında <code>.env</code> içindeki <code>GEMINI_API_KEY</code> ile çalışır. <code>.env</code>, yerel kullanıcı geri bildirimlerini tutan <code>feedback/feedback.db</code>, değerlendirme önbelleği <code>eval/.cache/</code> ve yerel gizli test belgeleri <code>.gitignore</code> ile sürüm kontrolü dışında tutulur; depoda yalnızca boş şablon <code>.env.example</code> paylaşılır.</p>
+            <div class="modal-callout">
+                <strong>Metrik Değerlendirme Notu:</strong> Cevapsız (unanswerable) sorularda <em>Answer Relevancy</em> doğru reddetme yanıtlarını <code>0.0000</code> ile cezalandırabildiği ve <em>Context Precision</em> doğası gereği <code>0.0000</code> döndürdüğü için, <code>eval/run_ragas.py</code> cevaplanabilir ve cevapsız soruları ayrı raporlayarak güvenilir baseline ölçümü sunar.
+            </div>
+        `,
+        tech: "Python 3.10+, Flask, Flask-CORS, LangChain (LCEL), FAISS, Ollama (Mistral / Llama 3.2), Hugging Face Embeddings (MiniLM-L12-v2), PyPDF, SQLite, RAGAS, Gemini Judge, HTML5, CSS3, JavaScript",
+        link: "smartdoc.html",
+        github: "https://github.com/hndnacar/smartdoc_project"
     },
 };
 
