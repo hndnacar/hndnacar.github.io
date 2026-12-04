@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurumsal Agentic Asistan | Ekran Görüntüleri | Handan Acar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="cursor-outline"></div>
+
+    <nav>
+        <a href="index.html" class="logo" style="text-decoration:none; color:inherit;">HANDAN<span>ACAR</span></a>
+        <ul>
+            <li><a href="index.html#projects">← Projelere Dön</a></li>
+            <li><a href="#screenshots">Ekran Görüntüleri</a></li>
+            <li><a href="#tech-summary">Mimari &amp; Güvenlik</a></li>
+            <li><a href="https://github.com/hndnacar/agentic_asistan" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+    </nav>
+
+    <header class="showcase-hero">
+        <div class="showcase-hero-inner">
+            <div class="showcase-icon-badge" aria-hidden="true">
+                🤖
+                <span>AGENTIC AI</span>
+            </div>
+            <span class="badge">Agentic AI • LangGraph, FastMCP, FAISS RAG &amp; Langfuse</span>
+            <h1>Kurumsal Agentic <span>Asistan</span> Vitrini</h1>
+            <p class="showcase-subtitle">
+                Kurumsal Envanter/Depo ve İnsan Kaynakları (İK) süreçlerini JWT/RBAC yetkilendirmesi, çift katmanlı yazma koruması (Human-in-the-Loop + rol denetimi), FAISS/Ollama RAG politika araması, Langfuse oturum izleme ve FastAPI OpenAPI katmanıyla yöneten platformun canlı ekran görüntüleri.
+            </p>
+            <div class="showcase-actions">
+                <a href="https://github.com/hndnacar/agentic_asistan" target="_blank" rel="noopener noreferrer" class="btn-main">GitHub Deposunu İncele</a>
+                <a href="index.html#projects" class="btn-outline">← Portföye Dön</a>
+            </div>
+            <div class="showcase-stats">
+                <div class="stat-chip">
+                    <strong>9</strong>
+                    <span>Ekran Görüntüsü</span>
+                </div>
+                <div class="stat-chip">
+                    <strong>7 Araç</strong>
+                    <span>FastMCP &amp; RAG</span>
+                </div>
+                <div class="stat-chip">
+                    <strong>40 Soru</strong>
+                    <span>Eval Benchmark</span>
+                </div>
+                <div class="stat-chip">
+                    <strong>35/35</strong>
+                    <span>Pytest &amp; CI/CD</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="screenshots" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Uygulama İçi Ekran Görüntüleri</h2>
+
+            <div class="filter-bar" role="tablist" aria-label="Ekran kategorileri">
+                <button class="filter-btn active" data-filter="all">Tümü (9)</button>
+                <button class="filter-btn" data-filter="envanter">Arayüz &amp; Envanter (3)</button>
+                <button class="filter-btn" data-filter="ik">İK &amp; FAISS RAG (2)</button>
+                <button class="filter-btn" data-filter="security">Güvenlik, İzleme &amp; API (4)</button>
+            </div>
+
+            <div class="gallery-grid desktop-grid" id="gallery-grid">
+                <article class="screen-card" data-category="envanter" data-index="0">
+                    <div class="desktop-frame">
+                        <img src="images/agentic-asistan/01_web_ui_ana_ekran.png" alt="Web Sohbet Arayüzü Karşılama Ekranı ve Rol Seçimi" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">01</span>
+                            <h3>Web Sohbet Arayüzü &amp; JWT Rol Seçimi</h3>
+                        </div>
+                        <p>Sol üstte standart/yetkili JWT rol seçici, canlı Ollama &amp; Langfuse durum göstergesi, otomatik session_id rozeti ve tek tıkla denenebilen hızlı başlangıç istemleri.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="envanter" data-index="1">
+                    <div class="desktop-frame">
+                        <img src="images/agentic-asistan/02_envanter_sorgu.png" alt="Envanter Ajanı Ürün Stok Sorgulama" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">02</span>
+                            <h3>Envanter Ajanı — Ürün Stok Sorgulama</h3>
+                        </div>
+                        <p>Supervisor yönlendirmesiyle Envanter MCP sunucusundaki stok_sorgula aracının URN-0001 için çağrılması ve yanıt altında Agent: envanter / Tool: stok_sorgula rozetleri.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="envanter" data-index="2">
+                    <div class="desktop-frame">
+                        <img src="images/agentic-asistan/05_depo_ozeti.png" alt="Envanter Ajanı Depo Özeti ve Kritik Stok Analizi" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">03</span>
+                            <h3>Envanter Ajanı — Depo Özeti &amp; Kritik Stok</h3>
+                        </div>
+                        <p>IST-MERKEZ deposu için toplam stok adedi, kritik stok eşiği altındaki ürün sayısı ve tükenen ürün özetinin depo_ozeti MCP aracıyla canlı raporlanması.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="ik" data-index="3">
+                    <div class="desktop-frame">
+                        <img src="images/agentic-asistan/06_ik_izin_bakiyesi.png" alt="İK Ajanı Çalışan İzin Bakiyesi Sorgulama" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">04</span>
+                            <h3>İK Ajanı — Çalışan İzin Bakiyesi Sorgulama</h3>
+                        </div>
+                        <p>İK Uzman Ajanının izin_bakiyesi_sorgula MCP aracıyla Selin Karahan (EMP-1001) için güncel izin bakiyesini veritabanından çekmesi (Agent: ik).</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="ik" data-index="4">
+                    <div class="desktop-frame">
+                        <img src="images/agentic-asistan/07_ik_politika_rag.png" alt="FAISS RAG Kurumsal İK Politikası Araması" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">05</span>
+                            <h3>FAISS + Ollama RAG — İK Politikası Araması</h3>
+                        </div>
+                        <p>6 kurumsal İK politikası dokümanından oluşturulan FAISS vektör indeksinde politika_ara aracıyla fazla mesai katsayılarının (%50 / 1,5x ve %100 / 2x) anlamsal olarak getirilmesi.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="security" data-index="5">
+                    <div class="desktop-frame">
+                        <img src="images/agentic-asistan/03_hitl_yazma_onayi.png" alt="Human-in-the-Loop Yazma Onayı Akışı" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">06</span>
+                            <h3>Human-in-the-Loop (HITL) — Yazma Onayı</h3>
+                        </div>
+                        <p>stok_hareketi_ekle yazma işlemi öncesi LangGraph interrupt() düğümünde duraklatma, JSON parametre önizlemesi ve etkileşimli Onayla / Reddet kontrol kartı.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="security" data-index="6">
+                    <div class="desktop-frame">
+                        <img src="images/agentic-asistan/08_rbac_yetki_korumasi.png" alt="JWT RBAC Yetkisiz Yazma Koruması" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">07</span>
+                            <h3>Savunmada Derinlik — JWT/RBAC Yetki Koruması</h3>
+                        </div>
+                        <p>standart (Salt Okuma) rolündeki kullanıcı yazma işlemini onaylasa dahi FastMCP sunucusunun require_yetkili_role denetimiyle veritabanı değişikliğini engellemesi.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="security" data-index="7">
+                    <div class="desktop-frame">
+                        <img src="images/agentic-asistan/04_langfuse_sessions.png" alt="Langfuse Gözlemlenebilirlik Oturum İzleme Ekranı" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">08</span>
+                            <h3>Langfuse Gözlemlenebilirlik — Oturum İzleme</h3>
+                        </div>
+                        <p>Her sohbet oturumunun session_id altında gruplanması; yönlendirme kararları, MCP/RAG araç çağrıları, toplam süre, maliyet ve token kullanımının uçtan uca izlenmesi.</p>
+                    </div>
+                </article>
+
+                <article class="screen-card" data-category="security" data-index="8">
+                    <div class="desktop-frame">
+                        <img src="images/agentic-asistan/09_fastapi_openapi_docs.png" alt="FastAPI OpenAPI Swagger Dokümantasyonu" loading="lazy">
+                        <span class="zoom-hint">Büyüt</span>
+                    </div>
+                    <div class="screen-meta">
+                        <div class="screen-header-row">
+                            <span class="step-badge">09</span>
+                            <h3>FastAPI OpenAPI / Swagger Dokümantasyonu</h3>
+                        </div>
+                        <p>/health ve /chat uç noktaları, Bearer Authorization başlığı, HITL onay alanı ve Pydantic v2 istek/yanıt şemalarını sunan etkileşimli OpenAPI 3.1 arayüzü.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech-summary" class="showcase-summary">
+        <div class="container">
+            <h2 class="section-title">Teknoloji, Güvenlik &amp; Değerlendirme</h2>
+            <div class="showcase-summary-grid">
+                <div class="summary-card">
+                    <h3>Teknoloji Yığını</h3>
+                    <p>Python 3.11+, Resmi MCP SDK (FastMCP Streamable HTTP), LangGraph, LangChain MCP Adapters, FastAPI, FAISS, Ollama (<code>llama3.2</code> &amp; <code>nomic-embed-text</code>), Gemini 2.5 Flash, SQLite Checkpointer ve Docker Compose.</p>
+                </div>
+                <div class="summary-card">
+                    <h3>Çift Katmanlı Güvenlik (HITL + RBAC)</h3>
+                    <p>Veri yazan tüm araçlar (<code>stok_hareketi_ekle</code>, <code>izin_talebi_olustur</code>) önce LangGraph <code>interrupt()</code> insan onayından, ardından MCP sunucu sınırında JWT/Bearer imza ve <code>yetkili</code> rol denetiminden geçer.</p>
+                </div>
+                <div class="summary-card">
+                    <h3>Gözlemlenebilirlik, Eval &amp; Gizlilik</h3>
+                    <p><code>session_id</code> bazlı Langfuse izleme (Cloud/Local otomatik seçim), 40 soruluk 6 kategorili benchmark, 35/35 pytest CI/CD hattı ve %100 kurgusal/sentetik veri seti (<em>Anadolu Kuzey Teknoloji A.Ş.</em>).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Kapat">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Önceki">&#8249;</button>
+        <div class="lightbox-inner">
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption">
+                <h4 id="lightbox-title"></h4>
+                <p id="lightbox-desc"></p>
+            </div>
+        </div>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Sonraki">&#8250;</button>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="showcase-actions">
+                <a href="https://github.com/hndnacar/agentic_asistan" target="_blank" rel="noopener noreferrer" class="btn-main">GitHub Deposuna Git</a>
+                <a href="index.html#projects" class="btn-outline">← Tüm Projelere Dön</a>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Handan Acar • Geleceği Kodlayarak İnşa Ediyoruz</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Halka imleç
+        const cursor = document.querySelector("#cursor-outline");
+        window.addEventListener("mousemove", (e) => {
+            cursor.style.left = e.clientX - 15 + "px";
+            cursor.style.top = e.clientY - 15 + "px";
+        });
+
+        document.querySelectorAll('a, button, .screen-card').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                cursor.style.transform = "scale(1.8)";
+                cursor.style.background = "rgba(0, 209, 178, 0.1)";
+            });
+            item.addEventListener('mouseleave', () => {
+                cursor.style.transform = "scale(1)";
+                cursor.style.background = "transparent";
+            });
+        });
+
+        // Kategori filtreleme
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const cards = Array.from(document.querySelectorAll('.screen-card'));
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+                cards.forEach(card => {
+                    const match = filter === 'all' || card.getAttribute('data-category') === filter;
+                    card.classList.toggle('hidden', !match);
+                });
+            });
+        });
+
+        // Lightbox
+        const lightbox = document.getElementById('lightbox');
+        const lbImg = document.getElementById('lightbox-img');
+        const lbTitle = document.getElementById('lightbox-title');
+        const lbDesc = document.getElementById('lightbox-desc');
+        let currentIdx = 0;
+
+        function getVisibleCards() {
+            return cards.filter(c => !c.classList.contains('hidden'));
+        }
+
+        function showLightboxByCard(card) {
+            const visible = getVisibleCards();
+            currentIdx = visible.indexOf(card);
+            const img = card.querySelector('img');
+            const badge = card.querySelector('.step-badge').textContent;
+            const title = card.querySelector('h3').textContent;
+            const desc = card.querySelector('p').textContent;
+
+            lbImg.src = img.src;
+            lbImg.alt = img.alt;
+            lbTitle.textContent = `${badge}. ${title}`;
+            lbDesc.textContent = desc;
+
+            lightbox.classList.add('open');
+            lightbox.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('open');
+            lightbox.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        function navigateLightbox(step) {
+            const visible = getVisibleCards();
+            if (!visible.length) return;
+            currentIdx = (currentIdx + step + visible.length) % visible.length;
+            showLightboxByCard(visible[currentIdx]);
+        }
+
+        cards.forEach(card => {
+            card.addEventListener('click', () => showLightboxByCard(card));
+        });
+
+        document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+        document.getElementById('lightbox-prev').addEventListener('click', () => navigateLightbox(-1));
+        document.getElementById('lightbox-next').addEventListener('click', () => navigateLightbox(1));
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('open')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') navigateLightbox(1);
+            if (e.key === 'ArrowLeft') navigateLightbox(-1);
+        });
+    </script>
+</body>
+</html>
